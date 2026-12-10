@@ -548,3 +548,16 @@ a.inline{color:var(--gold);text-underline-offset:3px;}
 }
 .land p.land-label{margin:1.75rem 0 .4rem;}
 .land p.land-label:first-child{margin-top:0;}
+
+/* ---------- Etsy shop (JKLM Supply Co.) ---------- */
+.shop-banner{display:block;border:1px solid var(--hair);margin:0 0 1rem;}
+.shop-banner img{display:block;width:100%;height:auto;}
+.shop-banner:hover{border-color:var(--gold);}
+.shop-intro{margin:0 0 1.5rem;color:var(--paper-dim);}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.shop-item{display:flex;flex-direction:column;padding:.75rem;border:1px solid var(--hair);background:var(--panel);text-decoration:none;}
+.shop-item:hover{border-color:var(--gold);}
+.shop-item img{width:100%;aspect-ratio:3 / 4;object-fit:contain;background:#09121f;margin-bottom:.6rem;}
+.shop-kind{font-family:var(--font-mono);font-size:.65rem;text-transform:uppercase;color:var(--gold);}
+.shop-name{margin-top:.2rem;font-size:.9rem;color:var(--paper);}
+@media (max-width:720px){.shop-grid{grid-template-columns:1fr 1fr;}}
